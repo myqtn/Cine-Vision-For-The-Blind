@@ -1,0 +1,7 @@
+{
+  "name": "CineVision AI",
+  "description": "An AI-powered audio description companion for the visually impaired. Upload a movie and get real-time, intelligent descriptions of every scene, with the ability to ask questions via voice.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
